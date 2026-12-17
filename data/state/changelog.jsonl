@@ -45,3 +45,5 @@
 {"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"Lhk0001/cangqiong","id":1257094214,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"warframell/cangqiong","id":1289991730,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-17T12:30:34Z","action":"catalog-scan","scanned":293,"queued":0,"excluded":45,"updated":0,"water":"2026-12-17"}
+{"at":"2026-12-17T16:30:51Z","action":"radar-scan","scanned":38,"queued":1,"excluded":0,"skipped":37,"watermark":"2026-12-17"}
+{"at":"2026-12-17T16:30:54Z","action":"issue-open","repo":"cvocaloid-community/awesome-luotianyi","number":2}
