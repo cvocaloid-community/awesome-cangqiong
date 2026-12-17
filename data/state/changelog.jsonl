@@ -1,1 +1,47 @@
 {"at":"2026-12-17T09:52:14Z","action":"radar-scan","scanned":0,"queued":0,"excluded":0,"skipped":0,"watermark":"2026-12-17"}
+{"at":"2026-12-17T12:30:11Z","action":"exclude","repo":"zouhuidong/HiEasyX","id":519131531,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"wangmuy/awesome-nlp-chinese-corpus","id":101973947,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"TennousuAthena/pic-signature","id":340629976,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"gan-of-culture/anitor-stream","id":386759986,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"laughtale007/cangqiong","id":1223575291,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"ALightwingA/cangqiong","id":223883978,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"Jeasonnumone/CangQiong","id":1014773210,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"Chengxiaobao-20/cangqiong","id":887898025,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"648971722/cangqiong","id":1002477733,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"chengfei-520/cangqiong","id":1196719786,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"LiGuineng/Cangqiong","id":185552171,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"MYLinlei/CangQiong","id":1130934423,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"sinha404/cangqiong","id":969134694,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"GreenCat33/cangQiong","id":951657259,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"wanghongfa62/cangqiong","id":1182865365,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"2wy-git1/cangqiong","id":1238863255,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"LeoLqq/cangqiong","id":989523231,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"Zynuan/Cangqiong","id":778838511,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"haodong929/cangQiong","id":942955212,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"ghidonblonder-crypto/cangqiong","id":1169001180,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"TRX1122/cangqiong","id":667319985,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"n16182068/cangqiong","id":166171771,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"3-xiaoyangtongxue/cangqiong","id":856355899,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"2403574172/cangqiong","id":986857763,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"smile0914/cangqiong","id":673248292,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"zhengfan123/cangqiong","id":1309419569,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"pppan0928/cangqiong","id":822377296,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"wf1067070138/cangqiong","id":788853959,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"Little-By-Little/CangQiong","id":881182114,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"Leoo2333/CangQiong","id":827110535,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"ming860213/cangqiong","id":1383147688,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"Deadlike666/cangQiong","id":689049934,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"xxy-25/cangqiong","id":1036481043,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"mjc050214/cangqiong","id":1331796210,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"yuyuezhou/CangQiong","id":902721470,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"yikai0425-cloud/cangqiong","id":1251072686,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"Mrcyy0424/cangqiong","id":682961637,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"keepstandard/cangqiong","id":729365297,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"Phyllisman/cangqiong","id":736219578,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"None1235/cangqiong","id":989396164,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"Milu-ye/cangqiong","id":915947381,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"fater408/cangqiong","id":1123025493,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"767526864-create/cangqiong","id":1247308765,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"Lhk0001/cangqiong","id":1257094214,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"exclude","repo":"warframell/cangqiong","id":1289991730,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:34Z","action":"catalog-scan","scanned":293,"queued":0,"excluded":45,"updated":0,"water":"2026-12-17"}
