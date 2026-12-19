@@ -64,3 +64,5 @@
 {"at":"2026-12-18T21:39:54Z","action":"catalog-scan","scanned":82,"queued":0,"excluded":0,"updated":0,"water":"2026-12-18"}
 {"at":"2026-12-18T22:44:48Z","action":"radar-scan","scanned":19,"queued":0,"excluded":0,"skipped":18,"watermark":"2026-12-18"}
 {"at":"2026-12-19T02:05:38Z","action":"radar-scan","scanned":19,"queued":0,"excluded":0,"skipped":18,"watermark":"2026-12-19"}
+{"at":"2026-12-19T04:04:33Z","action":"exclude","repo":"waoo1984-png/oathlands","id":1502811631,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-19T04:04:37Z","action":"catalog-scan","scanned":87,"queued":0,"excluded":1,"updated":0,"water":"2026-12-19"}
