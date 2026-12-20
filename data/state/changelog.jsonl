@@ -78,3 +78,6 @@
 {"at":"2026-12-20T03:52:13Z","action":"exclude","repo":"igugyj/ShiningStars","id":1304957442,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-20T03:52:15Z","action":"catalog-scan","scanned":68,"queued":0,"excluded":1,"updated":0,"water":"2026-12-20"}
 {"at":"2026-12-20T06:14:37Z","action":"radar-scan","scanned":11,"queued":0,"excluded":0,"skipped":11,"watermark":"2026-12-20"}
+{"at":"2026-12-20T11:42:57Z","action":"exclude","repo":"aib-abc/aincrad-ue5","id":1504266585,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-20T11:42:58Z","action":"exclude","repo":"andysingal/llm-course","id":681455868,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-20T11:43:04Z","action":"catalog-scan","scanned":59,"queued":0,"excluded":2,"updated":0,"water":"2026-12-20"}
