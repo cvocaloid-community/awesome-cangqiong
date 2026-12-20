@@ -81,3 +81,4 @@
 {"at":"2026-12-20T11:42:57Z","action":"exclude","repo":"aib-abc/aincrad-ue5","id":1504266585,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-20T11:42:58Z","action":"exclude","repo":"andysingal/llm-course","id":681455868,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-20T11:43:04Z","action":"catalog-scan","scanned":59,"queued":0,"excluded":2,"updated":0,"water":"2026-12-20"}
+{"at":"2026-12-20T12:15:23Z","action":"radar-scan","scanned":14,"queued":0,"excluded":0,"skipped":14,"watermark":"2026-12-20"}
