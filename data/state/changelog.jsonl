@@ -75,3 +75,5 @@
 {"at":"2026-12-19T20:55:40Z","action":"catalog-scan","scanned":63,"queued":0,"excluded":0,"updated":0,"water":"2026-12-19"}
 {"at":"2026-12-19T22:05:03Z","action":"radar-scan","scanned":41,"queued":0,"excluded":0,"skipped":40,"watermark":"2026-12-19"}
 {"at":"2026-12-20T00:54:36Z","action":"radar-scan","scanned":41,"queued":0,"excluded":0,"skipped":40,"watermark":"2026-12-20"}
+{"at":"2026-12-20T03:52:13Z","action":"exclude","repo":"igugyj/ShiningStars","id":1304957442,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-20T03:52:15Z","action":"catalog-scan","scanned":68,"queued":0,"excluded":1,"updated":0,"water":"2026-12-20"}
