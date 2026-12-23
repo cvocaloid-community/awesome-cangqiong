@@ -112,3 +112,5 @@
 {"at":"2026-12-23T13:12:37Z","action":"catalog-scan","scanned":63,"queued":0,"excluded":0,"updated":0,"water":"2026-12-23"}
 {"at":"2026-12-23T16:34:46Z","action":"radar-scan","scanned":21,"queued":0,"excluded":0,"skipped":18,"watermark":"2026-12-23"}
 {"at":"2026-12-23T21:55:27Z","action":"radar-scan","scanned":24,"queued":0,"excluded":0,"skipped":21,"watermark":"2026-12-23"}
+{"at":"2026-12-23T22:37:56Z","action":"exclude","repo":"dev-chuchu/wuyao-cangqiong-zhi-shi","id":1509321906,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-23T22:37:56Z","action":"catalog-scan","scanned":82,"queued":0,"excluded":1,"updated":0,"water":"2026-12-23"}
