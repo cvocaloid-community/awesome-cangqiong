@@ -117,3 +117,5 @@
 {"at":"2026-12-24T02:34:45Z","action":"radar-scan","scanned":26,"queued":0,"excluded":0,"skipped":23,"watermark":"2026-12-24"}
 {"at":"2026-12-24T05:04:59Z","action":"catalog-scan","scanned":98,"queued":0,"excluded":0,"updated":0,"water":"2026-12-24"}
 {"at":"2026-12-24T10:15:00Z","action":"radar-scan","scanned":22,"queued":0,"excluded":0,"skipped":22,"watermark":"2026-12-24"}
+{"at":"2026-12-24T13:21:07Z","action":"exclude","repo":"STJY2238/oss-radar","id":1486883560,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-24T13:21:10Z","action":"catalog-scan","scanned":70,"queued":0,"excluded":1,"updated":0,"water":"2026-12-24"}

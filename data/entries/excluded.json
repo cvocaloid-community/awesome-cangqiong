@@ -284,6 +284,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 1486883560,
+      "full_name": "STJY2238/oss-radar",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-24"
+    },
+    {
       "id": 340629976,
       "full_name": "TennousuAthena/pic-signature",
       "reason": "archived",
