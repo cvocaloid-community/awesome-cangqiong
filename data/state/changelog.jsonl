@@ -124,3 +124,5 @@
 {"at":"2026-12-24T22:32:03Z","action":"exclude","repo":"ygx2378/awesome-fable-5-2-games","id":1455489419,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-24T22:32:12Z","action":"catalog-scan","scanned":90,"queued":0,"excluded":1,"updated":0,"water":"2026-12-24"}
 {"at":"2026-12-25T02:31:54Z","action":"radar-scan","scanned":25,"queued":0,"excluded":0,"skipped":25,"watermark":"2026-12-25"}
+{"at":"2026-12-25T04:52:06Z","action":"exclude","repo":"kiingcocoon/starbreak","id":1510951959,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-25T04:52:18Z","action":"catalog-scan","scanned":104,"queued":0,"excluded":1,"updated":0,"water":"2026-12-25"}
