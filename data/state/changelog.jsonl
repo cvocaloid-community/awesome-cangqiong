@@ -127,3 +127,6 @@
 {"at":"2026-12-25T04:52:06Z","action":"exclude","repo":"kiingcocoon/starbreak","id":1510951959,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-25T04:52:18Z","action":"catalog-scan","scanned":104,"queued":0,"excluded":1,"updated":0,"water":"2026-12-25"}
 {"at":"2026-12-25T10:23:15Z","action":"radar-scan","scanned":9,"queued":0,"excluded":0,"skipped":9,"watermark":"2026-12-25"}
+{"at":"2026-12-25T13:09:45Z","action":"exclude","repo":"PENGBOMR/ecology-sci-palettes","id":1511385337,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-25T13:09:55Z","action":"exclude","repo":"kkone1238899/x-viral-video-pipeline","id":1413837695,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-25T13:09:55Z","action":"catalog-scan","scanned":69,"queued":0,"excluded":2,"updated":0,"water":"2026-12-25"}
