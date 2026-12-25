@@ -130,3 +130,4 @@
 {"at":"2026-12-25T13:09:45Z","action":"exclude","repo":"PENGBOMR/ecology-sci-palettes","id":1511385337,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-25T13:09:55Z","action":"exclude","repo":"kkone1238899/x-viral-video-pipeline","id":1413837695,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-25T13:09:55Z","action":"catalog-scan","scanned":69,"queued":0,"excluded":2,"updated":0,"water":"2026-12-25"}
+{"at":"2026-12-25T17:42:19Z","action":"radar-scan","scanned":13,"queued":0,"excluded":0,"skipped":13,"watermark":"2026-12-25"}
