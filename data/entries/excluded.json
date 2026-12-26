@@ -362,6 +362,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 1512315696,
+      "full_name": "x2937/mysky",
+      "reason": "empty repository",
+      "at": "2026-12-26"
+    },
+    {
       "id": 1358704800,
       "full_name": "xianyu110/awesome-gpt-6-astra",
       "reason": "aggregator: README indexes many unrelated repositories",
