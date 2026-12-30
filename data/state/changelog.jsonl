@@ -169,3 +169,6 @@
 {"at":"2026-12-29T22:42:40Z","action":"radar-scan","scanned":39,"queued":0,"excluded":0,"skipped":38,"watermark":"2026-12-29"}
 {"at":"2026-12-29T23:11:10Z","action":"catalog-scan","scanned":102,"queued":0,"excluded":0,"updated":0,"water":"2026-12-29"}
 {"at":"2026-12-30T03:30:10Z","action":"radar-scan","scanned":41,"queued":0,"excluded":0,"skipped":40,"watermark":"2026-12-30"}
+{"at":"2026-12-30T05:11:31Z","action":"exclude","repo":"gengulevel0/MHWA-OBT-MR-ModPack","id":1517600574,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-30T05:11:36Z","action":"exclude","repo":"AllenCoder/aetherbound-twin-realms","id":1517568675,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-30T05:11:49Z","action":"catalog-scan","scanned":118,"queued":0,"excluded":2,"updated":0,"water":"2026-12-30"}
