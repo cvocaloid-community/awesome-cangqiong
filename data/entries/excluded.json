@@ -248,6 +248,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 1519469202,
+      "full_name": "lubianyehou/yangyang-shizi-tv",
+      "reason": "empty repository",
+      "at": "2026-12-31"
+    },
+    {
       "id": 933188396,
       "full_name": "maqibg/Stargazer",
       "reason": "aggregator: README indexes many unrelated repositories",
@@ -480,6 +486,12 @@
       "full_name": "Zynuan/Cangqiong",
       "reason": "empty repository",
       "at": "2026-12-17"
+    },
+    {
+      "id": 1519493116,
+      "full_name": "zzy89216-gif/AethelZero",
+      "reason": "empty repository",
+      "at": "2026-12-31"
     }
   ]
 }
