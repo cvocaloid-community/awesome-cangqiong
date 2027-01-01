@@ -187,3 +187,4 @@
 {"at":"2026-12-31T16:22:09Z","action":"radar-scan","scanned":19,"queued":0,"excluded":0,"skipped":19,"watermark":"2026-12-31"}
 {"at":"2026-12-31T22:39:13Z","action":"radar-scan","scanned":17,"queued":0,"excluded":0,"skipped":16,"watermark":"2026-12-31"}
 {"at":"2026-12-31T23:13:46Z","action":"catalog-scan","scanned":101,"queued":0,"excluded":0,"updated":0,"water":"2026-12-31"}
+{"at":"2027-01-01T03:46:17Z","action":"radar-scan","scanned":17,"queued":0,"excluded":0,"skipped":16,"watermark":"2027-01-01"}
