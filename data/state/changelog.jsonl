@@ -192,3 +192,10 @@
 {"at":"2027-01-01T05:38:47Z","action":"catalog-scan","scanned":106,"queued":0,"excluded":1,"updated":0,"water":"2027-01-01"}
 {"at":"2027-01-01T12:44:10Z","action":"radar-scan","scanned":15,"queued":0,"excluded":0,"skipped":15,"watermark":"2027-01-01"}
 {"at":"2027-01-01T13:09:54Z","action":"refresh-metadata","touched":0,"read":0}
+{"at":"2027-01-01T14:36:27Z","action":"exclude","repo":"HLT110714/APEX-VELOCITY","id":1520597912,"reason":"empty repository","actor":"automation"}
+{"at":"2027-01-01T14:36:32Z","action":"exclude","repo":"enhansome/enhansome-lowcode","id":1331616739,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2027-01-01T14:36:33Z","action":"exclude","repo":"enhansome/enhansome-LLMs-In-China","id":1331628820,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2027-01-01T14:36:35Z","action":"exclude","repo":"enhansome/enhansome-ios-cn","id":1331638958,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2027-01-01T14:36:35Z","action":"exclude","repo":"enhansome/enhansome-llm-and-aigc","id":1331733545,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2027-01-01T14:36:35Z","action":"exclude","repo":"caiohome/awesome-caio","id":1262093832,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2027-01-01T14:36:36Z","action":"catalog-scan","scanned":78,"queued":0,"excluded":6,"updated":0,"water":"2027-01-01"}

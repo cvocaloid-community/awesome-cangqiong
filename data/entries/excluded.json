@@ -68,6 +68,12 @@
       "at": "2026-12-30"
     },
     {
+      "id": 1262093832,
+      "full_name": "caiohome/awesome-caio",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2027-01-01"
+    },
+    {
       "id": 1196719786,
       "full_name": "chengfei-520/cangqiong",
       "reason": "empty repository",
@@ -108,6 +114,30 @@
       "full_name": "dev-chuchu/wuyao-cangqiong-zhi-shi",
       "reason": "empty repository",
       "at": "2026-12-23"
+    },
+    {
+      "id": 1331638958,
+      "full_name": "enhansome/enhansome-ios-cn",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2027-01-01"
+    },
+    {
+      "id": 1331733545,
+      "full_name": "enhansome/enhansome-llm-and-aigc",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2027-01-01"
+    },
+    {
+      "id": 1331628820,
+      "full_name": "enhansome/enhansome-LLMs-In-China",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2027-01-01"
+    },
+    {
+      "id": 1331616739,
+      "full_name": "enhansome/enhansome-lowcode",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2027-01-01"
     },
     {
       "id": 1123025493,
@@ -168,6 +198,12 @@
       "full_name": "haodong929/cangQiong",
       "reason": "empty repository",
       "at": "2026-12-17"
+    },
+    {
+      "id": 1520597912,
+      "full_name": "HLT110714/APEX-VELOCITY",
+      "reason": "empty repository",
+      "at": "2027-01-01"
     },
     {
       "id": 1502946163,
