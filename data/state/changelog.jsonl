@@ -202,3 +202,6 @@
 {"at":"2027-01-01T20:50:51Z","action":"radar-scan","scanned":19,"queued":0,"excluded":0,"skipped":18,"watermark":"2027-01-01"}
 {"at":"2027-01-01T23:18:14Z","action":"catalog-scan","scanned":106,"queued":0,"excluded":0,"updated":0,"water":"2027-01-01"}
 {"at":"2027-01-02T01:58:24Z","action":"radar-scan","scanned":20,"queued":0,"excluded":0,"skipped":19,"watermark":"2027-01-02"}
+{"at":"2027-01-02T05:01:45Z","action":"exclude","repo":"ziqiwang275-netizen/mifeng","id":1521311793,"reason":"empty repository","actor":"automation"}
+{"at":"2027-01-02T05:01:50Z","action":"exclude","repo":"quick123-666/futu-eight-realms","id":1521329403,"reason":"empty repository","actor":"automation"}
+{"at":"2027-01-02T05:01:57Z","action":"catalog-scan","scanned":113,"queued":0,"excluded":2,"updated":0,"water":"2027-01-02"}
